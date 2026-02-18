@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://beavertontreeguys.com/sitemap.xml
